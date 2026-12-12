@@ -4754,7 +4754,7 @@ MonoBehaviour:
   participantID: 
   condition: 
   therapistID: 
-  sessionNumberOverride: 1
+  sessionNumberOverride: 0
   useConfigFile: 1
   exportFolder: VRLogs
   exportJSON: 1
@@ -4838,10 +4838,70 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 240392524509470706, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 467621720058034734, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1281711916507010586, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1388507589379465551, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1794722250040577268, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1840005157657186213, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2269247845743975459, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2597115966741841961, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3011336527097477863, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3792351634625871570, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4568584667495420168, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5411105819126732920, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5693696807428952020, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6457965961798342676, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 0963c8b2a44768343a7c3247882abd80, type: 2}
+    - target: {fileID: 7027292971972395038, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7625288855163214988, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8314901061012202793, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.71128666

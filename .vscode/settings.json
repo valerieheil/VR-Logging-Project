@@ -67,5 +67,10 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "VR-Logging-Project.slnx"
+    "dotnet.defaultSolution": "VR-Logging-Project.slnx",
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+    "terminal.integrated.env.windows": {
+        "PATH": "${workspaceFolder}/.venv/Scripts;${env:LOCALAPPDATA}\\Programs\\Python\\Python315;${env:LOCALAPPDATA}\\Programs\\Python\\Python315\\Scripts;${env:PATH}"
+    }
 }
