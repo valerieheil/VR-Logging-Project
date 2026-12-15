@@ -319,7 +319,6 @@ GameObject:
   - component: {fileID: 2122520303374946927}
   - component: {fileID: 1013456721959661501}
   - component: {fileID: 6577670279885324777}
-  - component: {fileID: 613360974340493540}
   m_Layer: 0
   m_Name: Water Bottle
   m_TagString: gazeTrack
@@ -510,22 +509,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::StimulusObject
   stimulusID: WaterBottle_1
   category: 1
-  moveLogThreshold: 0.05
-  moveCheckInterval: 0.25
---- !u!114 &613360974340493540
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7903893647004453724}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 86d944aecd259444ab8687da88f5075a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::StimulusObject
-  stimulusID: BeerBottle4
-  category: 0
   moveLogThreshold: 0.05
   moveCheckInterval: 0.25
 --- !u!1 &7913466974741898963
