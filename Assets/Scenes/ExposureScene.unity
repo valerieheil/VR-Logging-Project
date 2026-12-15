@@ -183,7 +183,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1221109337345241369, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
       propertyPath: m_Name
-      value: KarlsbergBottle (2)
+      value: Beer Bottle (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1464611436991931140, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
+      propertyPath: objectLabel
+      value: BeerBottle_3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3183687196018004309, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
+      propertyPath: stimulusID
+      value: BeerBottle_3
       objectReference: {fileID: 0}
     - target: {fileID: 7306886468541008552, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
       propertyPath: m_LocalPosition.x
@@ -677,7 +685,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water Bottle (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 0}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -1094,7 +1103,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1221109337345241369, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
       propertyPath: m_Name
-      value: KarlsbergBottle (5)
+      value: Beer Bottle (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1464611436991931140, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
+      propertyPath: objectLabel
+      value: BeerBottle_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3183687196018004309, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
+      propertyPath: stimulusID
+      value: BeerBottle_6
       objectReference: {fileID: 0}
     - target: {fileID: 7306886468541008552, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1423,6 +1440,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -3458083798772595719, guid: d57084173682ceb48ac2a6302933da38, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -2232055793106109121, guid: d57084173682ceb48ac2a6302933da38, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2249366137894006397, guid: d57084173682ceb48ac2a6302933da38, type: 3}
       propertyPath: m_Interpolate
       value: 1
@@ -1535,7 +1560,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1221109337345241369, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
       propertyPath: m_Name
-      value: KarlsbergBottle (6)
+      value: Beer Bottle (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1464611436991931140, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
+      propertyPath: objectLabel
+      value: BeerBottle_7
+      objectReference: {fileID: 0}
+    - target: {fileID: 3183687196018004309, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
+      propertyPath: stimulusID
+      value: BeerBottle_7
       objectReference: {fileID: 0}
     - target: {fileID: 7306886468541008552, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1622,6 +1655,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -3458083798772595719, guid: d57084173682ceb48ac2a6302933da38, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -2232055793106109121, guid: d57084173682ceb48ac2a6302933da38, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2249366137894006397, guid: d57084173682ceb48ac2a6302933da38, type: 3}
       propertyPath: m_Interpolate
       value: 1
@@ -2511,6 +2552,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6577670279885324777, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: stimulusID
+      value: WaterBottle_4
+      objectReference: {fileID: 0}
     - target: {fileID: 7355513495503395490, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
       propertyPath: instanceId
       value: 6de08faf-91b7-4103-afd4-1a03ba49ba81
@@ -2519,7 +2564,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water Bottle (4)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 0}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -3145,6 +3191,80 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 394231813388541572, guid: cd6f234e68e2c5545a2b10a72f898445, type: 3}
+--- !u!1001 &760725213
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2091548451}
+    m_Modifications:
+    - target: {fileID: 1743848574248103288, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: instanceId
+      value: 6e07c66a-2fe9-4545-8b78-dc024475b477
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4.114302
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.92950064
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -8.682143
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6577670279885324777, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: stimulusID
+      value: WaterBottle_9
+      objectReference: {fileID: 0}
+    - target: {fileID: 7355513495503395490, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: instanceId
+      value: d6933344-89e9-47d6-b1ca-0acc83ca5777
+      objectReference: {fileID: 0}
+    - target: {fileID: 7903893647004453724, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_Name
+      value: Water Bottle (9)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+--- !u!4 &760725214 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+  m_PrefabInstance: {fileID: 760725213}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &764591578 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6472325728860918669, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
@@ -3207,6 +3327,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -3458083798772595719, guid: d57084173682ceb48ac2a6302933da38, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -2232055793106109121, guid: d57084173682ceb48ac2a6302933da38, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2249366137894006397, guid: d57084173682ceb48ac2a6302933da38, type: 3}
       propertyPath: m_Interpolate
       value: 1
@@ -3418,7 +3546,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1221109337345241369, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
       propertyPath: m_Name
-      value: KarlsbergBottle (8)
+      value: Beer Bottle (9)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1464611436991931140, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
+      propertyPath: objectLabel
+      value: BeerBottle_9
+      objectReference: {fileID: 0}
+    - target: {fileID: 3183687196018004309, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
+      propertyPath: stimulusID
+      value: BeerBottle_9
       objectReference: {fileID: 0}
     - target: {fileID: 7306886468541008552, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4156,7 +4292,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1221109337345241369, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
       propertyPath: m_Name
-      value: KarlsbergBottle (1)
+      value: Beer Bottle (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1464611436991931140, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
+      propertyPath: objectLabel
+      value: BeerBottle_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3183687196018004309, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
+      propertyPath: stimulusID
+      value: BeerBottle_2
       objectReference: {fileID: 0}
     - target: {fileID: 7306886468541008552, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4547,6 +4691,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -3458083798772595719, guid: d57084173682ceb48ac2a6302933da38, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -2232055793106109121, guid: d57084173682ceb48ac2a6302933da38, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2249366137894006397, guid: d57084173682ceb48ac2a6302933da38, type: 3}
       propertyPath: m_Interpolate
       value: 1
@@ -4694,6 +4846,80 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: a7720d3828e8a764c8dc8ba16017f951, type: 3}
+--- !u!1001 &1168173849
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2091548451}
+    m_Modifications:
+    - target: {fileID: 1743848574248103288, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: instanceId
+      value: 6d080d86-65a2-448d-99ef-f2c924532972
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3.8776755
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.9296737
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -8.613557
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6577670279885324777, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: stimulusID
+      value: WaterBottle_8
+      objectReference: {fileID: 0}
+    - target: {fileID: 7355513495503395490, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: instanceId
+      value: d6827aeb-912e-4d12-bbcc-ba8206a7c590
+      objectReference: {fileID: 0}
+    - target: {fileID: 7903893647004453724, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_Name
+      value: Water Bottle (8)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+--- !u!4 &1168173850 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+  m_PrefabInstance: {fileID: 1168173849}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1181200237 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7250809880966333148, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
@@ -4838,10 +5064,70 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 240392524509470706, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 467621720058034734, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1281711916507010586, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1388507589379465551, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1794722250040577268, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1840005157657186213, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2269247845743975459, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2597115966741841961, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3011336527097477863, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3792351634625871570, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4568584667495420168, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5411105819126732920, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5693696807428952020, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6457965961798342676, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 0963c8b2a44768343a7c3247882abd80, type: 2}
+    - target: {fileID: 7027292971972395038, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7625288855163214988, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8314901061012202793, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.71128666
@@ -5429,6 +5715,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6577670279885324777, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: stimulusID
+      value: WaterBottle_3
+      objectReference: {fileID: 0}
     - target: {fileID: 7355513495503395490, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
       propertyPath: instanceId
       value: 9574bba6-fe77-4c38-a7e5-e46ddcee466c
@@ -5437,7 +5727,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water Bottle (3)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 0}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -5484,7 +5775,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1221109337345241369, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
       propertyPath: m_Name
-      value: KarlsbergBottle (4)
+      value: Beer Bottle (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1464611436991931140, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
+      propertyPath: objectLabel
+      value: BeerBottle_5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3183687196018004309, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
+      propertyPath: stimulusID
+      value: BeerBottle_5
       objectReference: {fileID: 0}
     - target: {fileID: 7306886468541008552, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5944,7 +6243,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1221109337345241369, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
       propertyPath: m_Name
-      value: KarlsbergBottle (7)
+      value: Beer Bottle (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1464611436991931140, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
+      propertyPath: objectLabel
+      value: BeerBottle_8
+      objectReference: {fileID: 0}
+    - target: {fileID: 3183687196018004309, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
+      propertyPath: stimulusID
+      value: BeerBottle_8
       objectReference: {fileID: 0}
     - target: {fileID: 7306886468541008552, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
       propertyPath: m_LocalPosition.x
@@ -6087,7 +6394,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1221109337345241369, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
       propertyPath: m_Name
-      value: KarlsbergBottle (3)
+      value: Beer Bottle (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1464611436991931140, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
+      propertyPath: objectLabel
+      value: BeerBottle_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3183687196018004309, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
+      propertyPath: stimulusID
+      value: BeerBottle_4
       objectReference: {fileID: 0}
     - target: {fileID: 7306886468541008552, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
       propertyPath: m_LocalPosition.x
@@ -6768,6 +7083,80 @@ MonoBehaviour:
   installationRoutineCheckpoint:
     _installationRoutineId: 
     _installationVariants: []
+--- !u!1001 &1801063654
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2091548451}
+    m_Modifications:
+    - target: {fileID: 1743848574248103288, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: instanceId
+      value: 47bf0f56-7a15-4202-bffc-2a7a8c6eb8fa
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3.8975224
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.6857314
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -9.0099535
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6577670279885324777, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: stimulusID
+      value: WaterBottle_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7355513495503395490, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: instanceId
+      value: 1fe47bda-b72c-4327-8dcd-76bf63bfe261
+      objectReference: {fileID: 0}
+    - target: {fileID: 7903893647004453724, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_Name
+      value: Water Bottle (6)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+--- !u!4 &1801063655 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+  m_PrefabInstance: {fileID: 1801063654}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1811350834 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3026331158329278080, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
@@ -7202,6 +7591,80 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 469219f5bd74f274b880b206f2c8e89f, type: 3}
+--- !u!1001 &1916724564
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2091548451}
+    m_Modifications:
+    - target: {fileID: 1743848574248103288, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: instanceId
+      value: 64f0fe3d-0f8a-4770-b517-d3b2a66f517f
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4.3506107
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.6857313
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -8.931434
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6577670279885324777, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: stimulusID
+      value: WaterBottle_7
+      objectReference: {fileID: 0}
+    - target: {fileID: 7355513495503395490, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: instanceId
+      value: 3bd7ed14-ba70-4a6e-a02f-685c9600b19a
+      objectReference: {fileID: 0}
+    - target: {fileID: 7903893647004453724, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: m_Name
+      value: Water Bottle (7)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+--- !u!4 &1916724565 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4124788620580593129, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+  m_PrefabInstance: {fileID: 1916724564}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1919847952 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5408081210255961410, guid: 9aa57e50e18d174469da477e32f78749, type: 3}
@@ -7735,6 +8198,10 @@ Transform:
   - {fileID: 1274579879}
   - {fileID: 655188971}
   - {fileID: 8423186917882781428}
+  - {fileID: 1801063655}
+  - {fileID: 1916724565}
+  - {fileID: 1168173850}
+  - {fileID: 760725214}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2093605083 stripped
@@ -7932,6 +8399,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6577670279885324777, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: stimulusID
+      value: WaterBottle_2
+      objectReference: {fileID: 0}
     - target: {fileID: 7355513495503395490, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
       propertyPath: instanceId
       value: a234f383-a50b-4802-97a0-78696ccf76c5
@@ -7940,7 +8411,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water Bottle (2)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 0}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -8091,11 +8563,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6577670279885324777, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
+      propertyPath: stimulusID
+      value: WaterBottle_5
+      objectReference: {fileID: 0}
     - target: {fileID: 7903893647004453724, guid: 9a5ecc32d15c0cd48a47c0b0ab393cc5, type: 3}
       propertyPath: m_Name
-      value: Water Bottle
+      value: Water Bottle (5)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 0}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -8110,7 +8587,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1221109337345241369, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
       propertyPath: m_Name
-      value: KarlsbergBottle
+      value: Beer Bottle (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1464611436991931140, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
+      propertyPath: objectLabel
+      value: BeerBottle_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3183687196018004309, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
+      propertyPath: stimulusID
+      value: BeerBottle_1
       objectReference: {fileID: 0}
     - target: {fileID: 7306886468541008552, guid: ee5eaf886305f7a458a6c2129ec9d2f5, type: 3}
       propertyPath: m_LocalPosition.x
