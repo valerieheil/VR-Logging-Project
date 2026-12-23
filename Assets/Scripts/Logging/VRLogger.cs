@@ -121,6 +121,7 @@ public class VRLogger : MonoBehaviour
        Instance = this;
        DontDestroyOnLoad(gameObject);
 
+       Directory.CreateDirectory(LogsRoot());
        StartSession();
    }
 

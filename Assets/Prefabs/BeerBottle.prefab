@@ -105,7 +105,7 @@ GameObject:
   - component: {fileID: 1464611436991931140}
   - component: {fileID: 3183687196018004309}
   m_Layer: 0
-  m_Name: KarlsbergBottle
+  m_Name: BeerBottle
   m_TagString: gazeTrack
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

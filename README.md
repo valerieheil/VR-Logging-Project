@@ -37,7 +37,7 @@ Full definitions, formulas and limitations: [`docs/FEATURE_DEFINITIONS.md`](docs
 
 ## Repository structure
 
-```
+```json
 Assets/
   Scripts/
     Logging/    VRLogger, SessionController, SessionMetadata, LogEvent
@@ -60,18 +60,17 @@ docs/           feature definitions, dashboard, research plan, system comparison
 ## Running a session
 
 1. Open the project in Unity and open **ExposureScene**.
-2. Set the patient for the next session, either in the `VRLogger` Inspector or with a config file pushed to the headset:
+2. Set the participant for the next session in `Assets/Scripts/Analysis/templates/session_config.json`:
    ```
-   adb push session_config.json /sdcard/Android/data/<app id>/files/VRLogs/
-   ```
-   ```json
-   { "participantID": "P001", "condition": "AlcoholCue", "therapistID": "T01", "sessionNumber": 0 }
+   {
+     "participantID": "P002",
+     "condition": "AlcoholCue",
+     "therapistID": "T01",
+     "sessionNumber": 0,
+     "notes": ""
+   }
    ```
    `sessionNumber: 0` means automatic numbering. Use pseudonymised codes only, never names.
-<<<<<<< Updated upstream
-3. Run the scene via Quest Link or build to the headset.
-4. Controller buttons: **A** (right) exports the session, **X** (left) starts a new session (the running one is exported first). In the Editor, keys A, X and M (marker) work too.
-=======
 3. Before launching the app, push the config to the Quest. Replace `<app id>` with **Player Settings > Android > Package Name**:
    ```powershell
    adb shell mkdir -p /sdcard/Android/data/<app id>/files/VRLogs
@@ -79,8 +78,7 @@ docs/           feature definitions, dashboard, research plan, system comparison
    ```
    `VRLogger` reads this file at each session start. The `VRLogs` folder is also created automatically when the app launches.
 4. Run the scene via Quest Link or build to the headset.
-5. Press **X** (left controller) to save a snapshot while the session keeps recording. Pressing X again overwrites the same session files with the latest data. Closing the app writes the final data to those same files. X on the keyboard does the same in the Editor; **M** adds a marker.
->>>>>>> Stashed changes
+5. Controller buttons: **A** (right) exports the session, **X** (left) starts a new session (the running one is exported first). In the Editor, keys A, X and M (marker) work too.
 
 Setup details for new scenes and objects: [`SETUP_GUIDE.txt`](SETUP_GUIDE.txt) (if present) and [`docs/CHANGELOG_v2.md`](docs/CHANGELOG_v2.md).
 
@@ -90,6 +88,10 @@ Setup details for new scenes and objects: [`SETUP_GUIDE.txt`](SETUP_GUIDE.txt) (
 adb pull /sdcard/Android/data/<app id>/files/VRLogs C:\VRLogs
 python Analysis/run_pipeline.py --logs C:\VRLogs --questionnaires questionnaires.xlsx --out C:\VRResults
 ```
+
+With `participantID` set, logs are saved in participant/session folders, for example:
+`VRLogs/P002/P002_S01_2026-12-23_204332/`.
+On the Quest, `VRLogs` is inside the app's Android data directory; after pulling it, it can be placed at `ExposureEnvironmentV2\VRLogs`.
 
 Then open `C:\VRResults\dashboard.html` by double-click. It works without internet.
 

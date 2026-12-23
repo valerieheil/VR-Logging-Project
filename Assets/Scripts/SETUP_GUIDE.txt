@@ -133,13 +133,20 @@ STEP 9 — Build to Meta Quest 3
 1. File → Build Settings → Android → Build and Run
 2. Plug in Quest 3 via USB
 3. Accept the "Allow USB Debugging" prompt in the headset
-4. The app installs and launches automatically
-5. After your test session, press the A button on the right controller
+4. Edit Assets/Scripts/Analysis/templates/session_config.json and set the
+   participantID and other IDs for this session.
+5. Before starting the app/session, push the config to the Quest (replace
+   [your app ID] with Player Settings → Android → Package Name):
+     adb shell mkdir -p /sdcard/Android/data/[your app ID]/files/VRLogs
+     adb push Assets/Scripts/Analysis/templates/session_config.json /sdcard/Android/data/[your app ID]/files/VRLogs/session_config.json
+   If Build and Run already launched the app, close/restart it after pushing;
+   the config is read when each session starts.
+6. After your test session, press the A button on the right controller
    to export data
-6. To get the files OFF the headset:
+7. To get the files OFF the headset:
    - Use Android File Transfer (Mac) or Windows Explorer (PC)
    - Navigate to:  Android/data/[your app ID]/files/VRLogs/
-   - Copy the Session_XXXX folder to your PC
+   - Copy the participant folder (e.g. P002) to your PC
 
 
 ================================================================
@@ -147,9 +154,10 @@ WHERE YOUR DATA GOES
 ================================================================
 After export, each session creates a folder like:
   VRLogs/
-    Session_2026-05-18_143022/
-      Session_2026-05-18_143022.json   ← structured, all metadata
-      Session_2026-05-18_143022.csv    ← open in Excel or Python
+    P002/
+      P002_S01_2026-12-23_204332/
+        P002_S01_2026-12-23_204332.json   ← structured, all metadata
+        P002_S01_2026-12-23_204332.csv    ← open in Excel or Python
 
 CSV columns:
   eventType | objectID | timestamp | posX | posY | posZ | duration | extra
