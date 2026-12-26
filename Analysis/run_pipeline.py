@@ -23,7 +23,9 @@ from pathlib import Path
 
 import pandas as pd
 
-sys.path.insert(0, str(Path(__file__).parent))
+analysis_root = Path(__file__).resolve().parent
+sys.path.insert(0, str(analysis_root))
+sys.path.insert(0, str(analysis_root.parent / "Assets" / "Scripts" / "Analysis"))
 from vrlog import __version__  # noqa: E402
 from vrlog import analysis, dashboard, questionnaires, report  # noqa: E402
 from vrlog.sessions import KEY_FEATURES, load_sessions  # noqa: E402

@@ -19,8 +19,7 @@
 //    * Stimulus registry (StimulusObject) -> trigger vs neutral objects
 //    * SessionStart / SessionEnd / Marker events
 //    * Automatic feature extraction + therapist summary + participant index
-//    * Safety: X (new session) exports the running session first;
-//              a session can only be exported once (no duplicate rows)
+//    * X writes a snapshot; app quit finalizes and overwrites that snapshot
 // ============================================================
 
 using System;
@@ -170,7 +169,27 @@ public class VRLogger : MonoBehaviour
        Debug.Log($"[VRLogger] Session started: {sessionID}");
    }
 
-   /// <summary>Stops logging and exports all collected data. Safe to call twice.</summary>
+   /// <summary>Writes the current session to disk without stopping it.</summary>
+   public void SaveSnapshot()
+   {
+       if (!_isRunning || _exported)
+       {
+           Debug.Log($"[VRLogger] Session {sessionID} is not running - snapshot skipped.");
+           return;
+       }
+
+       _frozenDuration = SessionTime;
+       try
+       {
+           WriteSessionFiles(_frozenDuration);
+       }
+       finally
+       {
+           _frozenDuration = -1f;
+       }
+   }
+
+   /// <summary>Stops logging and writes the final session data. Safe to call twice.</summary>
    public void ExportData()
    {
        if (_exported)
@@ -185,6 +204,11 @@ public class VRLogger : MonoBehaviour
        _isRunning = false;
        _exported  = true;
 
+       WriteSessionFiles(_frozenDuration);
+   }
+
+   private void WriteSessionFiles(float duration)
+   {
        Debug.Log($"[VRLogger] Exporting {_eventBuffer.Count} events for session {sessionID}");
 
        string folder = SessionFolder();
@@ -200,7 +224,7 @@ public class VRLogger : MonoBehaviour
        {
            try
            {
-               var features = FeatureExtractor.Extract(_eventBuffer, _frozenDuration, featureSettings);
+               var features = FeatureExtractor.Extract(_eventBuffer, duration, featureSettings);
                SessionReportWriter.Write(folder,
                                          _meta.HasParticipant ? ParticipantFolder() : null,
                                          LogsRoot(), _meta, features);

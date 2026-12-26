@@ -106,9 +106,9 @@ STEP 7 — Set Up SessionController
 1. Select the [SessionController] GameObject
 2. Add Component → "SessionController"
 3. Default buttons:
-   - Right A button (One)   → Exports/ends session
-   - Left X button (Three)  → Starts new session
-4. You can also call ExportAndEnd() from a UI button if you build one
+   - Left X button (Three)  → Saves a snapshot; logging continues
+   - Closing the app        → Writes final data to the same session files
+4. You can also call SaveSnapshot() from a UI button if you build one
 
 
 ================================================================
@@ -121,7 +121,7 @@ STEP 8 — Test in Editor (before building to Quest)
 4. In Console you'll see events like:
    [VRLogger] 2.34s | GazeEnter | AlcoholicBottle
    [VRLogger] 5.12s | Grab | AlcoholicBottle
-5. Press STOP — autoExportOnQuit triggers
+5. Press X to save a snapshot, or press STOP — autoExportOnQuit writes final data on app quit
 6. Find your files at:
    Windows: C:\Users\YOU\AppData\LocalLow\[CompanyName]\[AppName]\VRLogs\
    Mac:     ~/Library/Application Support/[CompanyName]/[AppName]/VRLogs/

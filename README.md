@@ -68,8 +68,19 @@ docs/           feature definitions, dashboard, research plan, system comparison
    { "participantID": "P001", "condition": "AlcoholCue", "therapistID": "T01", "sessionNumber": 0 }
    ```
    `sessionNumber: 0` means automatic numbering. Use pseudonymised codes only, never names.
+<<<<<<< Updated upstream
 3. Run the scene via Quest Link or build to the headset.
 4. Controller buttons: **A** (right) exports the session, **X** (left) starts a new session (the running one is exported first). In the Editor, keys A, X and M (marker) work too.
+=======
+3. Before launching the app, push the config to the Quest. Replace `<app id>` with **Player Settings > Android > Package Name**:
+   ```powershell
+   adb shell mkdir -p /sdcard/Android/data/<app id>/files/VRLogs
+   adb push Assets/Scripts/Analysis/templates/session_config.json /sdcard/Android/data/<app id>/files/VRLogs/session_config.json
+   ```
+   `VRLogger` reads this file at each session start. The `VRLogs` folder is also created automatically when the app launches.
+4. Run the scene via Quest Link or build to the headset.
+5. Press **X** (left controller) to save a snapshot while the session keeps recording. Pressing X again overwrites the same session files with the latest data. Closing the app writes the final data to those same files. X on the keyboard does the same in the Editor; **M** adds a marker.
+>>>>>>> Stashed changes
 
 Setup details for new scenes and objects: [`SETUP_GUIDE.txt`](SETUP_GUIDE.txt) (if present) and [`docs/CHANGELOG_v2.md`](docs/CHANGELOG_v2.md).
 
