@@ -1,8 +1,5 @@
 {
   "participantID": "P004",
-=======
-  "participantID": "P002",
->>>>>>> 162251b (Plant added and code updated)
   "condition": "AlcoholCue",
   "therapistID": "T01",
   "sessionNumber": 0,

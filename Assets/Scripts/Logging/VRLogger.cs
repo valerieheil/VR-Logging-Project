@@ -131,6 +131,12 @@ public class VRLogger : MonoBehaviour
            ExportData();
    }
 
+   private void OnApplicationPause(bool paused)
+   {
+       if (paused && _isRunning && !_exported)
+           SaveSnapshot();
+   }
+
    // ── Public API ───────────────────────────────────────────
 
    /// <summary>Log any event. Ignored when no session is running.</summary>
